@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <!-- Banner salvo em assets/header.svg. Para mudar, edite e baixe de novo:
      https://capsule-render.vercel.app/api?type=waving&section=header&color=0:1a1b27,50:04378a,100:3b82f6&height=200&text=Gustavo%20Prehl&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Engenharia%20de%20Software%20%26%20Dados&descSize=18&descAlignY=56&animation=fadeIn -->
-<img width="100%" src="assets/header.svg" alt="Gustavo Prehl" />
+<img width="100%" src="https://raw.githubusercontent.com/gustavoprehl/gustavoprehl/main/assets/header.svg" alt="Gustavo Prehl" />
 
 <div align="center">
 
@@ -77,11 +77,11 @@
 <!--
   Linguagens: gerado pelo workflow (sem rate limit). Para usar uma instância
   HTTP no lugar, troque o src abaixo por (ajuste só a URL base):
-  https://SUA_INSTANCIA.vercel.app/api/top-langs?username=gustavoprehl&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=70a5fd&text_color=a9b1d6&border_color=e4e2e2&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
+  https://SUA_INSTANCIA.vercel.app/api/top-langs?username=gustavoprehl&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=ffffff&text_color=ffffff&border_color=e4e2e2&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
   URL base pública que funciona hoje: https://github-stats-extended.vercel.app
 -->
 <a href="https://github.com/gustavoprehl"><img width="49%" src="https://raw.githubusercontent.com/gustavoprehl/gustavoprehl/output/top-langs.svg" alt="Linguagens mais usadas" /></a>
-<a href="https://github.com/gustavoprehl"><img width="49%" src="https://streak-stats.demolab.com/?user=gustavoprehl&theme=tokyonight&background=1a1b27&border=e4e2e2&stroke=e4e2e2&ring=3b82f6&fire=3b82f6&currStreakLabel=70a5fd&sideLabels=70a5fd&currStreakNum=ffffff&sideNums=ffffff&dates=a9b1d6&hide_border=false&border_radius=4.5&locale=pt_BR&card_width=466&card_height=190" alt="Sequência de contribuições" /></a>
+<a href="https://github.com/gustavoprehl"><img width="49%" src="https://streak-stats.demolab.com/?user=gustavoprehl&theme=tokyonight&background=1a1b27&border=e4e2e2&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&hide_border=false&border_radius=4.5&locale=pt_BR&card_width=466&card_height=190" alt="Sequência de contribuições" /></a>
 
 </div>
 
@@ -152,4 +152,4 @@
 
 <!-- Footer salvo em assets/footer.svg. Origem:
      https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:3b82f6,50:04378a,100:1a1b27&height=120 -->
-<img width="100%" src="assets/footer.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/gustavoprehl/gustavoprehl/main/assets/footer.svg" alt="" />

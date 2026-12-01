@@ -44,12 +44,12 @@ jobs:
             {
               "bg_color": "1a1b27",
               "border_color": "e4e2e2",
-              "title_color": "70a5fd",
-              "color": "a9b1d6",
-              "line": "3b82f6",
-              "point": "70a5fd",
+              "title_color": "ffffff",
+              "color": "ffffff",
+              "line": "ffffff",
+              "point": "ffffff",
               "area": true,
-              "area_color": "3b82f6",
+              "area_color": "ffffff",
               "grid": true,
               "hide_border": false,
               "radius": 5,
@@ -63,7 +63,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=70a5fd&text_color=a9b1d6&border_color=e4e2e2&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=ffffff&text_color=ffffff&border_color=e4e2e2&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
           path: dist/top-langs.svg
           # Se a geração falhar, o job para antes de publicar e o perfil
           # continua mostrando o último card que funcionou.
