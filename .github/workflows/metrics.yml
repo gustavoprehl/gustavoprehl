@@ -34,17 +34,15 @@ jobs:
           config_timezone: America/Sao_Paulo
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          # Paleta do perfil: fundo branco, textos e ícones em azul e o
-          # calendário em tons de azul no lugar do verde.
+          # Paleta do perfil: fundo branco, textos e ícones em azul. Os
+          # calendários usam fill="#..." com os verdes do GitHub, então cada
+          # tom é trocado por um azul equivalente via seletor de atributo.
           extras_css: |
             svg { background: #ffffff; color: #04378a !important; }
             h1, h2, h3 { color: #04378a !important; }
             .field svg, h1 svg, h2 svg, h3 svg { fill: #3b82f6 !important; }
-            :root {
-              --color-calendar-graph-day-L1-bg: #c6dcfc;
-              --color-calendar-graph-day-L2-bg: #70a5fd;
-              --color-calendar-graph-day-L3-bg: #3b82f6;
-              --color-calendar-graph-day-L4-bg: #04378a;
-            }
+            [fill="#ebedf0" i] { fill: #eef3fb !important; }
+            [fill="#9be9a8" i] { fill: #c6dcfc !important; }
+            [fill="#40c463" i] { fill: #70a5fd !important; }
+            [fill="#30a14e" i] { fill: #3b82f6 !important; }
+            [fill="#216e39" i] { fill: #04378a !important; }
