@@ -1,5 +1,7 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=header&color=0:1a1b27,50:04378a,100:3b82f6&height=200&text=Gustavo%20Prehl&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Engenharia%20de%20Software%20%26%20Dados&descSize=18&descAlignY=56&animation=fadeIn" alt="Gustavo Prehl" />
+<!-- Banner salvo em assets/header.svg. Para mudar, edite e baixe de novo:
+     https://capsule-render.vercel.app/api?type=waving&section=header&color=0:1a1b27,50:04378a,100:3b82f6&height=200&text=Gustavo%20Prehl&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Engenharia%20de%20Software%20%26%20Dados&descSize=18&descAlignY=56&animation=fadeIn -->
+<img width="100%" src="assets/header.svg" alt="Gustavo Prehl" />
 
 <div align="center">
 
@@ -149,4 +151,6 @@
   <img src="https://komarev.com/ghpvc/?username=gustavoprehl&color=04378a&style=for-the-badge&label=Visitas%20no%20perfil" alt="Visitas no perfil" />
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:3b82f6,50:04378a,100:1a1b27&height=120" alt="" />
+<!-- Footer salvo em assets/footer.svg. Origem:
+     https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:3b82f6,50:04378a,100:1a1b27&height=120 -->
+<img width="100%" src="assets/footer.svg" alt="" />
