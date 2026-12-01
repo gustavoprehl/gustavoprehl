@@ -36,8 +36,15 @@ jobs:
           plugin_isocalendar_duration: full-year
           plugin_achievements: yes
           plugin_achievements_display: compact
-          # Títulos das seções em azul, como no resto do perfil. O fundo fica
-          # transparente para o painel funcionar nos temas claro e escuro.
+          # Paleta do perfil: fundo branco, textos e ícones em azul e o
+          # calendário em tons de azul no lugar do verde.
           extras_css: |
-            h2 { color: #3b82f6 !important; }
-            h2 svg { fill: #3b82f6 !important; }
+            svg { background: #ffffff; color: #04378a !important; }
+            h1, h2, h3 { color: #04378a !important; }
+            .field svg, h1 svg, h2 svg, h3 svg { fill: #3b82f6 !important; }
+            :root {
+              --color-calendar-graph-day-L1-bg: #c6dcfc;
+              --color-calendar-graph-day-L2-bg: #70a5fd;
+              --color-calendar-graph-day-L3-bg: #3b82f6;
+              --color-calendar-graph-day-L4-bg: #04378a;
+            }
