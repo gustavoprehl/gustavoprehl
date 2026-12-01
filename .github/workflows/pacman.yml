@@ -1,0 +1,83 @@
+name: Atualizar Pac-Man e cards do perfil
+
+# Gera as imagens dinâmicas do README e publica tudo na branch "output":
+#   - pacman-contribution-graph.svg / pacman-contribution-graph-dark.svg
+#   - activity-graph.svg
+#   - top-langs.svg
+# Gerar os cards aqui (em vez de usar as instâncias públicas no Vercel)
+# evita rate limit e instabilidade: o README sempre mostra o último SVG gerado.
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # todo dia às 03:00 UTC (00:00 em Brasília)
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/pacman.yml"
+
+concurrency:
+  group: output-branch
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - name: Gerar o Pac-Man comendo as contribuições
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
+        # Saída: dist/pacman-contribution-graph.svg e dist/pacman-contribution-graph-dark.svg
+
+      - name: Gerar o gráfico de atividade
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: |
+            {
+              "bg_color": "1a1b27",
+              "border_color": "e4e2e2",
+              "title_color": "70a5fd",
+              "color": "a9b1d6",
+              "line": "3b82f6",
+              "point": "70a5fd",
+              "area": true,
+              "area_color": "3b82f6",
+              "grid": true,
+              "hide_border": false,
+              "radius": 5,
+              "days": 31,
+              "custom_title": "Atividade no GitHub"
+            }
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Gerar o card de linguagens mais usadas
+        uses: stats-organization/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=70a5fd&text_color=a9b1d6&border_color=e4e2e2&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
+          path: dist/top-langs.svg
+          # Se a geração falhar, o job para antes de publicar e o perfil
+          # continua mostrando o último card que funcionou.
+          fail_on_error: "true"
+          # STATS_TOKEN (opcional): PAT com escopos "repo" e "read:user" para
+          # contar também os repositórios privados. Sem ele, usa o token padrão
+          # e conta só os repositórios públicos.
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Publicar as imagens na branch output
+        uses: crazy-max/ghaction-github-pages@v5.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

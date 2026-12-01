@@ -1,0 +1,43 @@
+name: Atualizar painel de métricas
+
+# Gera metrics.svg com lowlighter/metrics e publica na branch "output"
+# (a mesma do Pac-Man). Precisa do secret METRICS_TOKEN: um token clássico
+# com os escopos "read:user" e "repo".
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # todo dia às 03:30 UTC, depois do workflow do Pac-Man
+  workflow_dispatch:
+
+concurrency:
+  group: output-branch
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - name: Gerar o painel de métricas
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ${{ github.repository_owner }}
+          filename: metrics.svg
+          committer_branch: output
+          committer_message: "chore: atualizar painel de métricas"
+          template: classic
+          base: header, activity, community, repositories
+          config_timezone: America/Sao_Paulo
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          # Títulos das seções em azul, como no resto do perfil. O fundo fica
+          # transparente para o painel funcionar nos temas claro e escuro.
+          extras_css: |
+            h2 { color: #3b82f6 !important; }
+            h2 svg { fill: #3b82f6 !important; }
