@@ -5,7 +5,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=Business+Architecture+Senior+Analyst+%40+Accenture;Engenharia+de+Software+%40+PUC+Minas;Dados+%26+Analytics)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=04378A&background=FFFFFF&center=true&vCenter=true&width=720&lines=Business+Architecture+Senior+Analyst+%40+Accenture;Engenharia+de+Software+%40+PUC+Minas;Dados+%26+Analytics)](https://git.io/typing-svg)
 
 <!-- ===================== REDES SOCIAIS ===================== -->
 <a href="https://www.linkedin.com/in/gustavoprehl/"><img src="https://raw.githubusercontent.com/gustavoprehl/gustavoprehl/main/assets/badges/linkedin.svg" alt="LinkedIn" /></a>
