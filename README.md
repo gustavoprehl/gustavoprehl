@@ -25,8 +25,7 @@
 🎓 Engenharia de Software na **PUC Minas** (conclusão em 2027)<br>
 🔭 Atualmente: API REST de gestão de biblioteca com pipeline de entrega contínua e um survey sobre métricas em produtos de dados<br>
 🌱 Aprendendo: Salesforce Marketing Cloud (trilha de SFMC no Trailhead)<br>
-🏐 Fora do código, jogo vôlei
-<!-- ⚡ Curiosidade: SUA_CURIOSIDADE_AQUI  (tire o comentário e adicione "<br>" na linha acima quando preencher) -->
+⚡ Curiosidade: nas horas vagas, sou jogador de vôlei de areia 🏐
 
 </div>
 
